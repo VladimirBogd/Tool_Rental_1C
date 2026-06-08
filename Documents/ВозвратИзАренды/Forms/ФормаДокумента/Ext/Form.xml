@@ -1,0 +1,204 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.19">
+	<AutoTime>CurrentOrLast</AutoTime>
+	<UsePostingMode>Auto</UsePostingMode>
+	<RepostOnWrite>true</RepostOnWrite>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<ChildItems>
+		<InputField name="Номер" id="1">
+			<DataPath>Объект.Number</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="НомерКонтекстноеМеню" id="2"/>
+			<ExtendedTooltip name="НомерРасширеннаяПодсказка" id="3"/>
+		</InputField>
+		<InputField name="Дата" id="4">
+			<DataPath>Объект.Date</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="ДатаКонтекстноеМеню" id="5"/>
+			<ExtendedTooltip name="ДатаРасширеннаяПодсказка" id="6"/>
+		</InputField>
+		<InputField name="Клиент" id="7">
+			<DataPath>Объект.Клиент</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="КлиентКонтекстноеМеню" id="8"/>
+			<ExtendedTooltip name="КлиентРасширеннаяПодсказка" id="9"/>
+		</InputField>
+		<InputField name="Подразделение" id="10">
+			<DataPath>Объект.Подразделение</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="ПодразделениеКонтекстноеМеню" id="11"/>
+			<ExtendedTooltip name="ПодразделениеРасширеннаяПодсказка" id="12"/>
+		</InputField>
+		<InputField name="ИтоговаяСтоимостьАренды" id="13">
+			<DataPath>Объект.ИтоговаяСтоимостьАренды</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="ИтоговаяСтоимостьАрендыКонтекстноеМеню" id="14"/>
+			<ExtendedTooltip name="ИтоговаяСтоимостьАрендыРасширеннаяПодсказка" id="15"/>
+		</InputField>
+		<InputField name="ИтоговаяСуммаШтрафов" id="16">
+			<DataPath>Объект.ИтоговаяСуммаШтрафов</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="ИтоговаяСуммаШтрафовКонтекстноеМеню" id="17"/>
+			<ExtendedTooltip name="ИтоговаяСуммаШтрафовРасширеннаяПодсказка" id="18"/>
+		</InputField>
+		<Table name="Инструменты" id="19">
+			<Representation>List</Representation>
+			<AutoInsertNewRow>true</AutoInsertNewRow>
+			<EnableStartDrag>true</EnableStartDrag>
+			<EnableDrag>true</EnableDrag>
+			<DataPath>Объект.Инструменты</DataPath>
+			<RowFilter xsi:nil="true"/>
+			<ContextMenu name="ИнструментыКонтекстноеМеню" id="20"/>
+			<AutoCommandBar name="ИнструментыКоманднаяПанель" id="21"/>
+			<ExtendedTooltip name="ИнструментыРасширеннаяПодсказка" id="22"/>
+			<SearchStringAddition name="ИнструментыСтрокаПоиска" id="23">
+				<AdditionSource>
+					<Item>Инструменты</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ИнструментыСтрокаПоискаКонтекстноеМеню" id="24"/>
+				<ExtendedTooltip name="ИнструментыСтрокаПоискаРасширеннаяПодсказка" id="25"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="ИнструментыСостояниеПросмотра" id="26">
+				<AdditionSource>
+					<Item>Инструменты</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ИнструментыСостояниеПросмотраКонтекстноеМеню" id="27"/>
+				<ExtendedTooltip name="ИнструментыСостояниеПросмотраРасширеннаяПодсказка" id="28"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="ИнструментыУправлениеПоиском" id="29">
+				<AdditionSource>
+					<Item>Инструменты</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="ИнструментыУправлениеПоискомКонтекстноеМеню" id="30"/>
+				<ExtendedTooltip name="ИнструментыУправлениеПоискомРасширеннаяПодсказка" id="31"/>
+			</SearchControlAddition>
+			<ChildItems>
+				<LabelField name="ИнструментыНомерСтроки" id="32">
+					<DataPath>Объект.Инструменты.LineNumber</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ИнструментыНомерСтрокиКонтекстноеМеню" id="33"/>
+					<ExtendedTooltip name="ИнструментыНомерСтрокиРасширеннаяПодсказка" id="34"/>
+				</LabelField>
+				<InputField name="ИнструментыДокументПередачи" id="35">
+					<DataPath>Объект.Инструменты.ДокументПередачи</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ИнструментыДокументПередачиКонтекстноеМеню" id="36"/>
+					<ExtendedTooltip name="ИнструментыДокументПередачиРасширеннаяПодсказка" id="37"/>
+				</InputField>
+				<InputField name="ИнструментыНоменклатура" id="38">
+					<DataPath>Объект.Инструменты.Номенклатура</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ИнструментыНоменклатураКонтекстноеМеню" id="39"/>
+					<ExtendedTooltip name="ИнструментыНоменклатураРасширеннаяПодсказка" id="40"/>
+				</InputField>
+				<InputField name="ИнструментыИнвентарныйНомер" id="41">
+					<DataPath>Объект.Инструменты.ИнвентарныйНомер</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ИнструментыИнвентарныйНомерКонтекстноеМеню" id="42"/>
+					<ExtendedTooltip name="ИнструментыИнвентарныйНомерРасширеннаяПодсказка" id="43"/>
+				</InputField>
+				<InputField name="ИнструментыЦенаЗаДень" id="44">
+					<DataPath>Объект.Инструменты.ЦенаЗаДень</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ИнструментыЦенаЗаДеньКонтекстноеМеню" id="45"/>
+					<ExtendedTooltip name="ИнструментыЦенаЗаДеньРасширеннаяПодсказка" id="46"/>
+				</InputField>
+				<InputField name="ИнструментыСтоимостьАренды" id="47">
+					<DataPath>Объект.Инструменты.СтоимостьАренды</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ИнструментыСтоимостьАрендыКонтекстноеМеню" id="48"/>
+					<ExtendedTooltip name="ИнструментыСтоимостьАрендыРасширеннаяПодсказка" id="49"/>
+				</InputField>
+				<InputField name="ИнструментыПлановыеДатаИВремяВозврата" id="50">
+					<DataPath>Объект.Инструменты.ПлановыеДатаИВремяВозврата</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ИнструментыПлановыеДатаИВремяВозвратаКонтекстноеМеню" id="51"/>
+					<ExtendedTooltip name="ИнструментыПлановыеДатаИВремяВозвратаРасширеннаяПодсказка" id="52"/>
+				</InputField>
+				<InputField name="ИнструментыФактическиеДатаИВремяВозврата" id="53">
+					<DataPath>Объект.Инструменты.ФактическиеДатаИВремяВозврата</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ИнструментыФактическиеДатаИВремяВозвратаКонтекстноеМеню" id="54"/>
+					<ExtendedTooltip name="ИнструментыФактическиеДатаИВремяВозвратаРасширеннаяПодсказка" id="55"/>
+				</InputField>
+				<InputField name="ИнструментыСостояниеПриВозврате" id="56">
+					<DataPath>Объект.Инструменты.СостояниеПриВозврате</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ИнструментыСостояниеПриВозвратеКонтекстноеМеню" id="57"/>
+					<ExtendedTooltip name="ИнструментыСостояниеПриВозвратеРасширеннаяПодсказка" id="58"/>
+				</InputField>
+				<InputField name="ИнструментыКоэффициентРемонта" id="59">
+					<DataPath>Объект.Инструменты.КоэффициентРемонта</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ИнструментыКоэффициентРемонтаКонтекстноеМеню" id="60"/>
+					<ExtendedTooltip name="ИнструментыКоэффициентРемонтаРасширеннаяПодсказка" id="61"/>
+				</InputField>
+				<InputField name="ИнструментыДнейПросрочки" id="62">
+					<DataPath>Объект.Инструменты.ДнейПросрочки</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ИнструментыДнейПросрочкиКонтекстноеМеню" id="63"/>
+					<ExtendedTooltip name="ИнструментыДнейПросрочкиРасширеннаяПодсказка" id="64"/>
+				</InputField>
+				<InputField name="ИнструментыЧасовПросрочки" id="65">
+					<DataPath>Объект.Инструменты.ЧасовПросрочки</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ИнструментыЧасовПросрочкиКонтекстноеМеню" id="66"/>
+					<ExtendedTooltip name="ИнструментыЧасовПросрочкиРасширеннаяПодсказка" id="67"/>
+				</InputField>
+				<InputField name="ИнструментыШтрафПросрочка" id="68">
+					<DataPath>Объект.Инструменты.ШтрафПросрочка</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ИнструментыШтрафПросрочкаКонтекстноеМеню" id="69"/>
+					<ExtendedTooltip name="ИнструментыШтрафПросрочкаРасширеннаяПодсказка" id="70"/>
+				</InputField>
+				<InputField name="ИнструментыШтрафУтеря" id="71">
+					<DataPath>Объект.Инструменты.ШтрафУтеря</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ИнструментыШтрафУтеряКонтекстноеМеню" id="72"/>
+					<ExtendedTooltip name="ИнструментыШтрафУтеряРасширеннаяПодсказка" id="73"/>
+				</InputField>
+				<InputField name="ИнструментыШтрафПорча" id="74">
+					<DataPath>Объект.Инструменты.ШтрафПорча</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ИнструментыШтрафПорчаКонтекстноеМеню" id="75"/>
+					<ExtendedTooltip name="ИнструментыШтрафПорчаРасширеннаяПодсказка" id="76"/>
+				</InputField>
+			</ChildItems>
+		</Table>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DocumentObject.ВозвратИзАренды</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+			<UseAlways>
+				<Field>Объект.RegisterRecords</Field>
+			</UseAlways>
+		</Attribute>
+	</Attributes>
+</Form>

@@ -1,0 +1,254 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.19">
+	<AutoTime>CurrentOrLast</AutoTime>
+	<UsePostingMode>Auto</UsePostingMode>
+	<RepostOnWrite>true</RepostOnWrite>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="OnOpen">ПриОткрытии</Event>
+		<Event name="BeforeWrite">ПередЗаписью</Event>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<InputField name="Номер" id="1">
+			<DataPath>Объект.Number</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="НомерКонтекстноеМеню" id="2"/>
+			<ExtendedTooltip name="НомерРасширеннаяПодсказка" id="3"/>
+		</InputField>
+		<InputField name="Дата" id="4">
+			<DataPath>Объект.Date</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="ДатаКонтекстноеМеню" id="5"/>
+			<ExtendedTooltip name="ДатаРасширеннаяПодсказка" id="6"/>
+		</InputField>
+		<InputField name="Клиент" id="7">
+			<DataPath>Объект.Клиент</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="КлиентКонтекстноеМеню" id="8"/>
+			<ExtendedTooltip name="КлиентРасширеннаяПодсказка" id="9"/>
+		</InputField>
+		<InputField name="Подразделение" id="10">
+			<DataPath>Объект.Подразделение</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="ПодразделениеКонтекстноеМеню" id="11"/>
+			<ExtendedTooltip name="ПодразделениеРасширеннаяПодсказка" id="12"/>
+			<Events>
+				<Event name="OnChange">ПодразделениеПриИзменении</Event>
+			</Events>
+		</InputField>
+		<InputField name="ТипАренды" id="13">
+			<DataPath>Объект.ТипАренды</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="ТипАрендыКонтекстноеМеню" id="14"/>
+			<ExtendedTooltip name="ТипАрендыРасширеннаяПодсказка" id="15"/>
+			<Events>
+				<Event name="OnChange">ТипАрендыПриИзменении</Event>
+			</Events>
+		</InputField>
+		<InputField name="ДатаИВремяНачалаАренды" id="69">
+			<DataPath>Объект.ДатаИВремяНачалаАренды</DataPath>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="ДатаИВремяНачалаАрендыКонтекстноеМеню" id="70"/>
+			<ExtendedTooltip name="ДатаИВремяНачалаАрендыРасширеннаяПодсказка" id="71"/>
+		</InputField>
+		<UsualGroup name="ГруппаДни" id="65">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа дни</v8:content>
+				</v8:item>
+			</Title>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаДниРасширеннаяПодсказка" id="66"/>
+			<ChildItems>
+				<InputField name="ДатаВозврата" id="16">
+					<DataPath>Объект.ДатаВозврата</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ДатаВозвратаКонтекстноеМеню" id="17"/>
+					<ExtendedTooltip name="ДатаВозвратаРасширеннаяПодсказка" id="18"/>
+					<Events>
+						<Event name="OnChange">ДатаВозвратаПриИзменении</Event>
+					</Events>
+				</InputField>
+				<InputField name="КоличествоДней" id="19">
+					<DataPath>Объект.КоличествоДней</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="КоличествоДнейКонтекстноеМеню" id="20"/>
+					<ExtendedTooltip name="КоличествоДнейРасширеннаяПодсказка" id="21"/>
+					<Events>
+						<Event name="OnChange">КоличествоДнейПриИзменении</Event>
+					</Events>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаВремя" id="67">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа время</v8:content>
+				</v8:item>
+			</Title>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаВремяРасширеннаяПодсказка" id="68"/>
+			<ChildItems>
+				<InputField name="ВремяВозврата" id="22">
+					<DataPath>Объект.ВремяВозврата</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ВремяВозвратаКонтекстноеМеню" id="23"/>
+					<ExtendedTooltip name="ВремяВозвратаРасширеннаяПодсказка" id="24"/>
+					<Events>
+						<Event name="OnChange">ВремяВозвратаПриИзменении</Event>
+					</Events>
+				</InputField>
+				<InputField name="КоличествоЧасов" id="25">
+					<DataPath>Объект.КоличествоЧасов</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="КоличествоЧасовКонтекстноеМеню" id="26"/>
+					<ExtendedTooltip name="КоличествоЧасовРасширеннаяПодсказка" id="27"/>
+					<Events>
+						<Event name="OnChange">КоличествоЧасовПриИзменении</Event>
+					</Events>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<InputField name="ИтоговаяСтоимость" id="28">
+			<DataPath>Объект.ИтоговаяСтоимость</DataPath>
+			<ReadOnly>true</ReadOnly>
+			<EditMode>EnterOnInput</EditMode>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="ИтоговаяСтоимостьКонтекстноеМеню" id="29"/>
+			<ExtendedTooltip name="ИтоговаяСтоимостьРасширеннаяПодсказка" id="30"/>
+		</InputField>
+		<InputField name="ДокументБрони" id="31">
+			<DataPath>Объект.ДокументБрони</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="ДокументБрониКонтекстноеМеню" id="32"/>
+			<ExtendedTooltip name="ДокументБрониРасширеннаяПодсказка" id="33"/>
+		</InputField>
+		<Table name="Инструменты" id="34">
+			<Representation>List</Representation>
+			<AutoInsertNewRow>true</AutoInsertNewRow>
+			<EnableStartDrag>true</EnableStartDrag>
+			<EnableDrag>true</EnableDrag>
+			<DataPath>Объект.Инструменты</DataPath>
+			<RowFilter xsi:nil="true"/>
+			<ContextMenu name="ИнструментыКонтекстноеМеню" id="35"/>
+			<AutoCommandBar name="ИнструментыКоманднаяПанель" id="36"/>
+			<ExtendedTooltip name="ИнструментыРасширеннаяПодсказка" id="37"/>
+			<SearchStringAddition name="ИнструментыСтрокаПоиска" id="38">
+				<AdditionSource>
+					<Item>Инструменты</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ИнструментыСтрокаПоискаКонтекстноеМеню" id="39"/>
+				<ExtendedTooltip name="ИнструментыСтрокаПоискаРасширеннаяПодсказка" id="40"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="ИнструментыСостояниеПросмотра" id="41">
+				<AdditionSource>
+					<Item>Инструменты</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ИнструментыСостояниеПросмотраКонтекстноеМеню" id="42"/>
+				<ExtendedTooltip name="ИнструментыСостояниеПросмотраРасширеннаяПодсказка" id="43"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="ИнструментыУправлениеПоиском" id="44">
+				<AdditionSource>
+					<Item>Инструменты</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="ИнструментыУправлениеПоискомКонтекстноеМеню" id="45"/>
+				<ExtendedTooltip name="ИнструментыУправлениеПоискомРасширеннаяПодсказка" id="46"/>
+			</SearchControlAddition>
+			<ChildItems>
+				<LabelField name="ИнструментыНомерСтроки" id="47">
+					<DataPath>Объект.Инструменты.LineNumber</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ИнструментыНомерСтрокиКонтекстноеМеню" id="48"/>
+					<ExtendedTooltip name="ИнструментыНомерСтрокиРасширеннаяПодсказка" id="49"/>
+				</LabelField>
+				<InputField name="ИнструментыНоменклатура" id="50">
+					<DataPath>Объект.Инструменты.Номенклатура</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ИнструментыНоменклатураКонтекстноеМеню" id="51"/>
+					<ExtendedTooltip name="ИнструментыНоменклатураРасширеннаяПодсказка" id="52"/>
+				</InputField>
+				<InputField name="ИнструментыИнвентарныйНомер" id="53">
+					<DataPath>Объект.Инструменты.ИнвентарныйНомер</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ИнструментыИнвентарныйНомерКонтекстноеМеню" id="54"/>
+					<ExtendedTooltip name="ИнструментыИнвентарныйНомерРасширеннаяПодсказка" id="55"/>
+					<Events>
+						<Event name="OnChange">ИнструментыИнвентарныйНомерПриИзменении</Event>
+					</Events>
+				</InputField>
+				<InputField name="ИнструментыЦенаЗаДень" id="56">
+					<DataPath>Объект.Инструменты.ЦенаЗаДень</DataPath>
+					<ReadOnly>true</ReadOnly>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ИнструментыЦенаЗаДеньКонтекстноеМеню" id="57"/>
+					<ExtendedTooltip name="ИнструментыЦенаЗаДеньРасширеннаяПодсказка" id="58"/>
+				</InputField>
+				<InputField name="ИнструментыЦенаЗаЧас" id="59">
+					<DataPath>Объект.Инструменты.ЦенаЗаЧас</DataPath>
+					<ReadOnly>true</ReadOnly>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ИнструментыЦенаЗаЧасКонтекстноеМеню" id="60"/>
+					<ExtendedTooltip name="ИнструментыЦенаЗаЧасРасширеннаяПодсказка" id="61"/>
+				</InputField>
+				<InputField name="ИнструментыСтоимость" id="62">
+					<DataPath>Объект.Инструменты.Стоимость</DataPath>
+					<ReadOnly>true</ReadOnly>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ИнструментыСтоимостьКонтекстноеМеню" id="63"/>
+					<ExtendedTooltip name="ИнструментыСтоимостьРасширеннаяПодсказка" id="64"/>
+				</InputField>
+			</ChildItems>
+		</Table>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DocumentObject.ПередачаВАренду</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+			<UseAlways>
+				<Field>Объект.RegisterRecords</Field>
+			</UseAlways>
+		</Attribute>
+		<Attribute name="ЧасовВДне" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Часов в дне</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>10</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Nonnegative</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+	</Attributes>
+</Form>
